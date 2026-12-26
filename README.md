@@ -4,16 +4,16 @@
 
 Hier liegen die Spieldateien von **Guster-Rad**, einem Open-World-Spiel in Gusterath an der Ruwer, in den Dörfern ringsum und in Trier. Das Gelände, die Häuser und die Straßen stammen aus amtlichen offenen Geodaten.
 
-**Beta: Das Spiel ist in Arbeit.** Es kann stehen bleiben oder abstürzen; was seit dem letzten Speichern geschah, ist dann verloren. Eure Spielstände bleiben, wenn ihr eine neue Fassung einspielt. Benutzung auf eigene Verantwortung.
+**Beta: Das Spiel ist in Arbeit.** Es kann stehen bleiben oder abstürzen; was seit dem letzten Speichern geschah, ist dann verloren. Eure Spielstände bleiben, wenn ihr eine neue Version einspielt. Benutzung auf eigene Verantwortung.
 
-Jede Fassung steht unter [Releases](../../releases). **Ihr braucht zwei Dateien:** das Spiel für euer System und die Kartendaten, `GusterRad-v…-daten.pck`. Die Kartendaten sind für alle Systeme gleich. Bei jeder Fassung steht, welche Kartendaten zu ihr gehören; ändern sie sich nicht, behaltet ihr die Datei.
+Jede Version steht unter [Releases](../../releases). **Ihr ladet nur das Spiel für euer System.** Die Kartendaten, `GusterRad-v…-daten.pck`, holt es beim ersten Start selbst. Ihr könnt sie auch selbst laden, etwa für einen Rechner ohne Internet, und neben das Spiel legen; sie sind für alle Systeme gleich. Versionen bis 0.1.1 holen sie nicht selbst, dort legt ihr die Datei von Hand dazu.
 
 | System | Datei | Voraussetzung |
 | --- | --- | --- |
-| Windows | `GusterRad-v…-windows-x86_64.zip` | Windows 10 oder 11, 64 Bit, Grafikkarte mit Vulkan 1.2 |
+| Windows | `GusterRad-v…-windows-x86_64-setup.exe` oder `.zip` | Windows 10 oder 11, 64 Bit, Grafikkarte mit Vulkan 1.2 |
 | macOS | `GusterRad-v…-macos-universal.zip` | macOS 13 oder neuer, am besten ein Mac mit Apple-Chip (M1 oder neuer) |
 | Linux | `GusterRad-v…-linux-x86_64.AppImage` oder `.tar.gz` | 64 Bit, Grafikkarte mit Vulkan 1.2 |
-| alle | `GusterRad-v…-daten.pck` | gehört zu jedem System dazu |
+| alle | `GusterRad-v…-daten.pck` | holt das Spiel selbst |
 
 Der Rechner braucht 16 GB Arbeitsspeicher, 32 GB sind besser. Das Spiel allein belegt etwa 12 bis 15 GB, mit 16 GB ist es also knapp. Gemessen ist das unter Linux. Auf einem Mac hat das Spiel einen automatischen Probelauf ohne Bild bestanden; mit Bild haben wir es dort noch nicht gespielt. Auf einem echten Windows-Rechner haben wir es noch nicht gestartet. Was sonst gemessen und was als Mangel bekannt ist, steht beim Release.
 
@@ -21,37 +21,39 @@ Das Spiel ist nicht mit einem Zertifikat von Microsoft oder Apple signiert. Beid
 
 ### Windows
 
+**Unter Windows geht es am einfachsten mit dem Installationsprogramm `…-windows-x86_64-setup.exe`.** Es ist klein, lädt das Spiel und die Kartendaten selbst und braucht keine Administratorrechte. Das Installationsprogramm einer neuen Version lädt nur, was sich geändert hat.
+
+Ohne Installation geht es so.
+
 1. Die Zip-Datei mit „Alle extrahieren“ in einen Ordner entpacken. Aus der Zip-Datei heraus startet das Spiel nicht.
-2. `GusterRad-v…-daten.pck` in den Ordner `GusterRad` legen, neben `GusterRad.exe`. `GusterRad.pck` bleibt dort ebenfalls liegen.
-3. `GusterRad.exe` starten.
-4. Zeigt Windows „Der Computer wurde durch Windows geschützt“: „Weitere Informationen“, dann „Trotzdem ausführen“.
+2. Im Ordner `GusterRad` das Programm `GusterRad.exe` starten.
+3. Zeigt Windows „Der Computer wurde durch Windows geschützt“: „Weitere Informationen“, dann „Trotzdem ausführen“.
 
 ### macOS
 
 1. Die Zip-Datei öffnen und `Guster-Rad.app` in den Ordner „Programme“ ziehen.
-2. `GusterRad-v…-daten.pck` im Ordner „Downloads“ lassen oder neben die App legen.
-3. Die App starten. macOS meldet, dass es sie nicht überprüfen kann. Das Fenster schließen.
-4. Systemeinstellungen → „Datenschutz & Sicherheit“ → ganz unten bei Guster-Rad „Dennoch öffnen“. Das ist nur beim ersten Mal nötig.
-5. Fragt macOS, ob Guster-Rad auf den Ordner „Downloads“ zugreifen darf: „Erlauben“. Das Spiel sucht dort nur die Kartendaten. Wer das nicht möchte, legt die Datei in den Ordner `Library/Application Support/Guster-Rad` im eigenen Benutzerordner; das Spiel öffnet ihn auf Wunsch, wenn die Kartendaten fehlen.
+2. Die App starten. macOS meldet, dass es sie nicht überprüfen kann. Das Fenster schließen.
+3. Systemeinstellungen → „Datenschutz & Sicherheit“ → ganz unten bei Guster-Rad „Dennoch öffnen“. Das ist nur beim ersten Mal nötig.
+4. Fragt macOS, ob Guster-Rad auf den Ordner „Downloads“ zugreifen darf: Das Spiel sucht dort nur, ob ihr die Kartendaten schon geladen habt. Wer das nicht möchte, lehnt ab; das Spiel holt sie dann selbst.
 
-Wer [Homebrew](https://brew.sh) nutzt, installiert beide Dateien mit einem Befehl:
+Wer [Homebrew](https://brew.sh) nutzt, installiert Spiel und Kartendaten mit einem Befehl:
 
 ```sh
 brew install --cask ckesselh/tap/guster-rad-daten ckesselh/tap/guster-rad
 ```
 
-Neue Fassungen holt `brew upgrade`. Damit die App ohne Freigabe in den Systemeinstellungen startet, entfernt Homebrew bei ihr die Quarantäne-Markierung von macOS; das ist nicht der von Homebrew empfohlene Weg. Mehr dazu, auch zum Entfernen: [ckesselh/homebrew-tap](https://github.com/ckesselh/homebrew-tap).
+Neue Versionen holt `brew upgrade`. Damit die App ohne Freigabe in den Systemeinstellungen startet, entfernt Homebrew bei ihr die Quarantäne-Markierung von macOS; das ist nicht der von Homebrew empfohlene Weg. Mehr dazu, auch zum Entfernen: [ckesselh/homebrew-tap](https://github.com/ckesselh/homebrew-tap).
 
 ### Linux
 
-`GusterRad-v…-daten.pck` in denselben Ordner legen wie das AppImage. Dann das AppImage ausführbar machen und starten.
+Das AppImage ausführbar machen und starten.
 
 ```sh
 chmod +x GusterRad-v*-linux-x86_64.AppImage
 ./GusterRad-v*-linux-x86_64.AppImage
 ```
 
-Startet das AppImage nicht, weil FUSE fehlt, nehmt das Archiv: entpacken, `GusterRad-v…-daten.pck` in den Ordner `GusterRad` legen, dann `GusterRad/GusterRad.x86_64` starten.
+Startet das AppImage nicht, weil FUSE fehlt, nehmt das Archiv: entpacken, dann `GusterRad/GusterRad.x86_64` starten.
 
 ### Wenn der Rechner heiß oder laut wird
 
@@ -59,7 +61,7 @@ In den Einstellungen unter „Leistung“ die Stufe „Sparsam“ wählen. Das S
 
 ### Prüfsummen
 
-`SHA256SUMS.txt` liegt bei jeder Fassung. Unter Linux: `sha256sum -c SHA256SUMS.txt --ignore-missing`
+`SHA256SUMS.txt` liegt bei jeder Version. Unter Linux: `sha256sum -c SHA256SUMS.txt --ignore-missing`
 
 ### Rechte
 
@@ -77,14 +79,14 @@ These are the game files of **Guster-Rad**, an open-world game set in Gusterath 
 
 **Beta: the game is work in progress.** It may freeze or crash, and what happened since it was last saved is lost then. Your saved games stay when you install a new version. Use it at your own risk.
 
-Every version is under [Releases](../../releases). **You need two files:** the game for your system and the map data, `GusterRad-v…-daten.pck`. The map data are the same for all systems. Every version says which map data belong to it; when they have not changed, you keep the file.
+Every version is under [Releases](../../releases). **You only download the game for your system.** It fetches the map data, `GusterRad-v…-daten.pck`, by itself at the first start. You can also download them yourself, for example for a computer without internet, and put them beside the game; they are the same for all systems. Versions up to 0.1.1 do not fetch them, there you add the file by hand.
 
 | System | File | Needs |
 | --- | --- | --- |
-| Windows | `GusterRad-v…-windows-x86_64.zip` | Windows 10 or 11, 64 bit, a graphics card with Vulkan 1.2 |
+| Windows | `GusterRad-v…-windows-x86_64-setup.exe` or `.zip` | Windows 10 or 11, 64 bit, a graphics card with Vulkan 1.2 |
 | macOS | `GusterRad-v…-macos-universal.zip` | macOS 13 or newer, preferably a Mac with an Apple chip (M1 or newer) |
 | Linux | `GusterRad-v…-linux-x86_64.AppImage` or `.tar.gz` | 64 bit, a graphics card with Vulkan 1.2 |
-| all | `GusterRad-v…-daten.pck` | goes with every system |
+| all | `GusterRad-v…-daten.pck` | the game fetches it |
 
 The computer needs 16 GB of memory, 32 GB are better. The game alone takes about 12 to 15 GB, so 16 GB are tight. We measured this on Linux. On a Mac the game has passed an automatic run without a picture; we have not played it there with a picture yet. We have not started it on a real Windows computer yet. What else was measured, and the known faults, are in the text of the release (in German).
 
@@ -92,20 +94,22 @@ The game is not signed with a certificate from Microsoft or Apple, so both syste
 
 ### Windows
 
+**On Windows the installer `…-windows-x86_64-setup.exe` is the easiest way.** It is small, downloads the game and the map data itself and needs no administrator rights. The installer of a newer version only downloads what has changed.
+
+To play without installing, follow these steps.
+
 1. Unpack the zip file into a folder with "Extract All". The game does not start from inside the zip file.
-2. Put `GusterRad-v…-daten.pck` into the folder `GusterRad`, beside `GusterRad.exe`. `GusterRad.pck` stays there too.
-3. Start `GusterRad.exe`.
-4. If Windows says "Windows protected your PC": "More info", then "Run anyway".
+2. Start `GusterRad.exe` in the folder `GusterRad`.
+3. If Windows says "Windows protected your PC": "More info", then "Run anyway".
 
 ### macOS
 
 1. Open the zip file and move `Guster-Rad.app` to the Applications folder.
-2. Leave `GusterRad-v…-daten.pck` in the Downloads folder or put it beside the app.
-3. Start the app. macOS says that it cannot verify it. Close that window.
-4. System Settings → "Privacy & Security" → at the bottom, next to Guster-Rad, "Open Anyway". This is needed only the first time.
-5. If macOS asks whether Guster-Rad may access the Downloads folder: "Allow". The game only looks for the map data there. If you would rather not, put the file into the folder `Library/Application Support/Guster-Rad` in your home folder; the game offers to open it when the map data are missing.
+2. Start the app. macOS says that it cannot verify it. Close that window.
+3. System Settings → "Privacy & Security" → at the bottom, next to Guster-Rad, "Open Anyway". This is needed only the first time.
+4. If macOS asks whether Guster-Rad may access the Downloads folder: the game only looks whether you have downloaded the map data already. If you would rather not, decline; the game then fetches them itself.
 
-If you use [Homebrew](https://brew.sh), one command installs both files:
+If you use [Homebrew](https://brew.sh), one command installs the game and the map data:
 
 ```sh
 brew install --cask ckesselh/tap/guster-rad-daten ckesselh/tap/guster-rad
@@ -115,14 +119,14 @@ brew install --cask ckesselh/tap/guster-rad-daten ckesselh/tap/guster-rad
 
 ### Linux
 
-Put `GusterRad-v…-daten.pck` into the same folder as the AppImage. Then make the AppImage executable and start it.
+Make the AppImage executable and start it.
 
 ```sh
 chmod +x GusterRad-v*-linux-x86_64.AppImage
 ./GusterRad-v*-linux-x86_64.AppImage
 ```
 
-If the AppImage does not start because FUSE is missing, take the archive: unpack it, put `GusterRad-v…-daten.pck` into the folder `GusterRad`, then start `GusterRad/GusterRad.x86_64`.
+If the AppImage does not start because FUSE is missing, take the archive: unpack it, then start `GusterRad/GusterRad.x86_64`.
 
 ### If the computer gets hot or loud
 
