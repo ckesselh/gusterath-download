@@ -15,7 +15,7 @@ Jede Fassung steht unter [Releases](../../releases). **Ihr braucht zwei Dateien:
 | Linux | `GusterRad-v…-linux-x86_64.AppImage` oder `.tar.gz` | 64 Bit, Grafikkarte mit Vulkan 1.2 |
 | alle | `GusterRad-v…-daten.pck` | gehört zu jedem System dazu |
 
-Das Spiel belegt bis zu 10,5 GB Arbeitsspeicher; Rechner mit 8 GB reichen nicht. Gemessen ist das unter Linux. Auf einem echten Windows-Rechner und auf einem Mac haben wir diese Fassung noch nicht gestartet. Was sonst gemessen und was als Mangel bekannt ist, steht beim Release.
+Der Rechner braucht 16 GB Arbeitsspeicher, 32 GB sind besser. Das Spiel allein belegt etwa 12 bis 15 GB, mit 16 GB ist es also knapp. Gemessen ist das unter Linux. Auf einem Mac hat das Spiel einen automatischen Probelauf ohne Bild bestanden; mit Bild haben wir es dort noch nicht gespielt. Auf einem echten Windows-Rechner haben wir es noch nicht gestartet. Was sonst gemessen und was als Mangel bekannt ist, steht beim Release.
 
 Das Spiel ist nicht mit einem Zertifikat von Microsoft oder Apple signiert. Beide Systeme warnen deshalb vor dem ersten Start.
 
@@ -33,6 +33,14 @@ Das Spiel ist nicht mit einem Zertifikat von Microsoft oder Apple signiert. Beid
 3. Die App starten. macOS meldet, dass es sie nicht überprüfen kann. Das Fenster schließen.
 4. Systemeinstellungen → „Datenschutz & Sicherheit“ → ganz unten bei Guster-Rad „Dennoch öffnen“. Das ist nur beim ersten Mal nötig.
 5. Fragt macOS, ob Guster-Rad auf den Ordner „Downloads“ zugreifen darf: „Erlauben“. Das Spiel sucht dort nur die Kartendaten. Wer das nicht möchte, legt die Datei in den Ordner `Library/Application Support/Guster-Rad` im eigenen Benutzerordner; das Spiel öffnet ihn auf Wunsch, wenn die Kartendaten fehlen.
+
+Wer [Homebrew](https://brew.sh) nutzt, installiert beide Dateien mit einem Befehl:
+
+```sh
+brew install --cask ckesselh/tap/guster-rad-daten ckesselh/tap/guster-rad
+```
+
+Neue Fassungen holt `brew upgrade`. Damit die App ohne Freigabe in den Systemeinstellungen startet, entfernt Homebrew bei ihr die Quarantäne-Markierung von macOS; das ist nicht der von Homebrew empfohlene Weg. Mehr dazu, auch zum Entfernen: [ckesselh/homebrew-tap](https://github.com/ckesselh/homebrew-tap).
 
 ### Linux
 
@@ -78,7 +86,7 @@ Every version is under [Releases](../../releases). **You need two files:** the g
 | Linux | `GusterRad-v…-linux-x86_64.AppImage` or `.tar.gz` | 64 bit, a graphics card with Vulkan 1.2 |
 | all | `GusterRad-v…-daten.pck` | goes with every system |
 
-The game takes up to 10.5 GB of memory; 8 GB are not enough. We measured this on Linux. We have not started this version on a real Windows computer or on a Mac yet. What else was measured, and the known faults, are in the text of the release (in German).
+The computer needs 16 GB of memory, 32 GB are better. The game alone takes about 12 to 15 GB, so 16 GB are tight. We measured this on Linux. On a Mac the game has passed an automatic run without a picture; we have not played it there with a picture yet. We have not started it on a real Windows computer yet. What else was measured, and the known faults, are in the text of the release (in German).
 
 The game is not signed with a certificate from Microsoft or Apple, so both systems warn before the first start.
 
@@ -96,6 +104,14 @@ The game is not signed with a certificate from Microsoft or Apple, so both syste
 3. Start the app. macOS says that it cannot verify it. Close that window.
 4. System Settings → "Privacy & Security" → at the bottom, next to Guster-Rad, "Open Anyway". This is needed only the first time.
 5. If macOS asks whether Guster-Rad may access the Downloads folder: "Allow". The game only looks for the map data there. If you would rather not, put the file into the folder `Library/Application Support/Guster-Rad` in your home folder; the game offers to open it when the map data are missing.
+
+If you use [Homebrew](https://brew.sh), one command installs both files:
+
+```sh
+brew install --cask ckesselh/tap/guster-rad-daten ckesselh/tap/guster-rad
+```
+
+`brew upgrade` brings new versions. So that the app starts without approval in System Settings, Homebrew removes the macOS quarantine mark from it; this is not the way Homebrew recommends. More about it, also how to uninstall (in German): [ckesselh/homebrew-tap](https://github.com/ckesselh/homebrew-tap).
 
 ### Linux
 
