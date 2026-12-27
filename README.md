@@ -98,7 +98,7 @@ The game requires 16 GB of memory, though 32 GB is better. With 32 GB, it uses 1
 
 On a Mac the game has passed an automatic run without a picture; we have not played it there with a picture yet. If you would like to help, quit the game, enter `open -a Guster-Rad --args --probe` in Terminal, and then start a game as usual. It takes you to five places over about seven minutes and then shows where to find the file containing memory use and frames per second. Nothing is sent. If you send us the file, it will help us a lot.
 
-We have not started it on a real Windows computer yet. What else was measured, and the known faults, are in the text of the release (in German).
+We have not started it on a real Windows computer yet. What else was measured, and the known faults, are in the text of the release.
 
 The game is not signed with a certificate from Microsoft or Apple, so both systems warn before the first start.
 
