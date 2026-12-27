@@ -4,6 +4,8 @@
 
 Hier liegen die Spieldateien von **Guster-Rad**, einem Open-World-Spiel in Gusterath an der Ruwer, in den Dörfern ringsum und in Trier. Das Gelände, die Häuser und die Straßen stammen aus amtlichen offenen Geodaten.
 
+Menüs, Untertitel und Hinweise könnt ihr auf Deutsch oder Englisch lesen. Die Stimmen sind auf Deutsch.
+
 **Beta: Das Spiel ist in Arbeit.** Es kann stehen bleiben oder abstürzen; was seit dem letzten Speichern geschah, ist dann verloren. Eure Spielstände bleiben, wenn ihr eine neue Version einspielt. Benutzung auf eigene Verantwortung.
 
 Jede Version steht unter [Releases](../../releases). **Ihr ladet nur das Spiel für euer System.** Die Kartendaten, `GusterRad-v…-daten.pck`, holt es beim ersten Start selbst. Ihr könnt sie auch selbst laden, etwa für einen Rechner ohne Internet, und neben das Spiel legen; sie sind für alle Systeme gleich. Versionen bis 0.1.1 holen sie nicht selbst, dort legt ihr die Datei von Hand dazu.
@@ -79,7 +81,7 @@ Guster-Rad ist kostenlos, aber nicht quelloffen. Die Arbeit anderer, die darin s
 
 ## English
 
-These are the game files of **Guster-Rad**, an open-world game set in Gusterath in the Ruwer valley, the villages around it and the city of Trier in Germany. Terrain, houses and roads come from official open geodata. The game is in German.
+These are the game files of **Guster-Rad**, an open-world game set in Gusterath in the Ruwer valley, the villages around it and the city of Trier in Germany. Terrain, houses and roads come from official open geodata. Menus, subtitles and hints are available in German and English. The voices are in German.
 
 **Beta: the game is work in progress.** It may freeze or crash, and what happened since it was last saved is lost then. Your saved games stay when you install a new version. Use it at your own risk.
 
