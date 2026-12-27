@@ -15,7 +15,11 @@ Jede Version steht unter [Releases](../../releases). **Ihr ladet nur das Spiel f
 | Linux | `GusterRad-v…-linux-x86_64.AppImage` oder `.tar.gz` | 64 Bit, Grafikkarte mit Vulkan 1.2 |
 | alle | `GusterRad-v…-daten.pck` | holt das Spiel selbst |
 
-Der Rechner braucht 16 GB Arbeitsspeicher, 32 GB sind besser. Das Spiel allein belegt etwa 12 bis 15 GB, mit 16 GB ist es also knapp. Gemessen ist das unter Linux. Auf einem Mac hat das Spiel einen automatischen Probelauf ohne Bild bestanden; mit Bild haben wir es dort noch nicht gespielt. Auf einem echten Windows-Rechner haben wir es noch nicht gestartet. Was sonst gemessen und was als Mangel bekannt ist, steht beim Release.
+Ihr braucht 16 GB Arbeitsspeicher, 32 GB sind besser. Mit 32 GB belegt das Spiel 12 bis 15 GB. Mit 16 GB stellt es sich von selbst sparsamer ein und belegt weniger. Wie viel es genau ist, haben wir auf einem Mac noch nicht gemessen, und selbst gespielt haben wir es dort auch noch nicht. Daneben solltet ihr möglichst wenig anderes laufen lassen.
+
+Auf einem Mac hat das Spiel bisher nur einen automatischen Probelauf ohne Bild bestanden. Mit Bild hat es dort noch niemand von uns gespielt. Wenn ihr helfen mögt, beendet das Spiel und öffnet das Programm „Terminal“. Gebt `open -a Guster-Rad --args --probe` ein und startet wie immer ein Spiel. Es misst etwa sieben Minuten und zeigt danach, wo die Datei mit dem Ergebnis liegt. Die Datei könnt ihr uns schicken.
+
+Auf einem echten Windows-Rechner haben wir es noch nicht gestartet. Was sonst gemessen und was als Mangel bekannt ist, steht beim Release.
 
 Das Spiel ist nicht mit einem Zertifikat von Microsoft oder Apple signiert. Beide Systeme warnen deshalb vor dem ersten Start.
 
@@ -88,7 +92,11 @@ Every version is under [Releases](../../releases). **You only download the game 
 | Linux | `GusterRad-v…-linux-x86_64.AppImage` or `.tar.gz` | 64 bit, a graphics card with Vulkan 1.2 |
 | all | `GusterRad-v…-daten.pck` | the game fetches it |
 
-The computer needs 16 GB of memory, 32 GB are better. The game alone takes about 12 to 15 GB, so 16 GB are tight. We measured this on Linux. On a Mac the game has passed an automatic run without a picture; we have not played it there with a picture yet. We have not started it on a real Windows computer yet. What else was measured, and the known faults, are in the text of the release (in German).
+The game requires 16 GB of memory, though 32 GB is better. With 32 GB, it uses 12 to 15 GB. With 16 GB, it automatically adjusts to be more economical and uses less. We have not yet measured the exact amount on a Mac, and we have not played it there ourselves yet. As little else as possible should be running alongside it.
+
+On a Mac the game has passed an automatic run without a picture; we have not played it there with a picture yet. If you would like to help, quit the game, enter `open -a Guster-Rad --args --probe` in Terminal, and then start a game as usual. It takes you to five places over about seven minutes and then shows where to find the file containing memory use and frames per second. Nothing is sent. If you send us the file, it will help us a lot.
+
+We have not started it on a real Windows computer yet. What else was measured, and the known faults, are in the text of the release (in German).
 
 The game is not signed with a certificate from Microsoft or Apple, so both systems warn before the first start.
 
