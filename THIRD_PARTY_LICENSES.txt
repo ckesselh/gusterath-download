@@ -7450,7 +7450,8 @@ is given all the same.
 * Base mesh, targets and rig data of MPFB and MakeHuman, from which the people of the game were built
   https://static.makehumancommunity.org/mpfb.html
 * Photographs of road surfaces, ground and bark: ambientCG, https://ambientcg.com
-* Photographs of fabrics, loam and the bark of roots, a picnic table, parts of a fire extinguisher: Poly Haven,
+* Photographs of fabrics, loam and the bark of roots, a picnic table, parts of a fire extinguisher, planks and
+  steel of the cable drum: Poly Haven,
   https://polyhaven.com
 * The form of a laptop: https://tevy.dev/models/laptop
 * The form of a boxing glove: https://mint.gg/free-3d-models/boxing-glove
