@@ -15,10 +15,13 @@ let
   release = import ./release.nix;
   inherit (release) version tag;
 
+  # A file lies in the release it is named after.
+  from = name: lib.head (builtins.match "GusterRad-(v[0-9.]+-beta)-.*" name);
+
   files = lib.mapAttrs (
     name: hash:
     fetchurl {
-      url = "https://github.com/ckesselh/gusterath-download/releases/download/${tag}/${name}";
+      url = "https://github.com/ckesselh/gusterath-download/releases/download/${from name}/${name}";
       inherit hash;
     }
   ) release.hashes;
@@ -66,6 +69,10 @@ buildFHSEnv (
     # decorations of its own. The game runs fullscreen and needs none.
     profile = ''
       export LIBDECOR_PLUGIN_DIR=/var/empty
+
+      # The gamepad that Sunshine makes for a stream, when it arrives after the start: without this RB is Start and LB is Back.
+      export SDL_GAMECONTROLLERCONFIG="''${SDL_GAMECONTROLLERCONFIG:+$SDL_GAMECONTROLLERCONFIG
+      }050017945e0400008e02000014010000,Sunshine Xbox 360,a:b0,b:b1,x:b3,y:b4,leftshoulder:b6,rightshoulder:b7,back:b10,start:b11,guide:b12,leftstick:b13,rightstick:b14,leftx:a0,lefty:a1,rightx:a3,righty:a4,lefttrigger:a2,righttrigger:a5,dpup:h0.1,dpright:h0.2,dpdown:h0.4,dpleft:h0.8,platform:Linux,"
     '';
 
     extraInstallCommands = ''
